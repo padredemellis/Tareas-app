@@ -1,16 +1,10 @@
-# tareas_app
+Experimentando con MVVM + Riverpod en Flutter
 
-A new Flutter project.
+Estos días estuve profundizando en arquitectura de software aplicada a Flutter. Como ejercicio práctico, construí una clásica app de tareas… pero no te fijes en la funcionalidad, sino en cómo está organizada por dentro:
 
-## Getting Started
+Separación clara de responsabilidades (Modelo - Vista - ViewModel)
+Estado inmutable gestionado con StateNotifier
+Reactividad pura con Riverpod (sin setState)
+Código más testeable, mantenible y escalable
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+No es la app más original, pero me sirvió para interiorizar patrones que luego puedo llevar a proyectos más complejos.
